@@ -1,0 +1,23 @@
+
+
+*{
+    MARGIN:0;
+    PADDING: 0;   
+}
+img{
+    width: 40px;
+    height: 40px;
+}
+
+h2{
+
+}
+
+:root{
+    T-COLOR: RED;
+
+}
+
+H2{
+    COLOR: var(--t-color);
+}
